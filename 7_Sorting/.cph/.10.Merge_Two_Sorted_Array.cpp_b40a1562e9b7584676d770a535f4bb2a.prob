@@ -1,0 +1,1 @@
+{"name":"Local: 10","url":"f:\\Codes\\DSA GFG\\7_Sorting\\10.Merge_Two_Sorted_Array.cpp","tests":[{"id":1672403450048,"input":"3 4\n10 15 20 \n5 6 6 15","output":"5 6 6 10 15 15 20"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Codes\\DSA GFG\\7_Sorting\\10.Merge_Two_Sorted_Array.cpp","group":"local","local":true}

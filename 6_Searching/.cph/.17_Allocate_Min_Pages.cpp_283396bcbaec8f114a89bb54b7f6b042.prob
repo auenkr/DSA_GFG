@@ -1,0 +1,1 @@
+{"name":"Local: 17_Allocate_Min_Pages","url":"f:\\Codes\\DSA GFG\\Searching\\17_Allocate_Min_Pages.cpp","tests":[{"id":1672244405789,"input":"5 3\n10 20 10 30 10","output":"40"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Codes\\DSA GFG\\Searching\\17_Allocate_Min_Pages.cpp","group":"local","local":true}

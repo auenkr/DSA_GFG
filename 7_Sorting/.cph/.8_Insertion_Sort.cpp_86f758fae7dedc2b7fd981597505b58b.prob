@@ -1,0 +1,1 @@
+{"name":"Local: 8_Insertion_Sort","url":"f:\\Codes\\DSA GFG\\7_Sorting\\8_Insertion_Sort.cpp","tests":[{"id":1672341806556,"input":"6\n20 5 40 60 10 30","output":"5 10 20 30 40 60"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Codes\\DSA GFG\\7_Sorting\\8_Insertion_Sort.cpp","group":"local","local":true}
